@@ -181,5 +181,5 @@ def main():
             print("[提示] 無效選項，請重新輸入。")
 
 
-if __name__ == "main":
+if __name__ == "__main__":
     main()
